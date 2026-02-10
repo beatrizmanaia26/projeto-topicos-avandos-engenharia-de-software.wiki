@@ -19,11 +19,11 @@ Funcionalidades:
 Para todas as funcionalidades utilizar VUE, importes de bilioteca e banco de dados, o primeiro para facilitar o desenvolvimento trazendo componetizações e reutilização de modelos prontos.
 
 # 2-Identificar artefatos de reuso 
-## frameowrk: VUE.js <br>
-## componentes <br>
-## bibliotecas <br>
-## Banco de Dados: Supabase (postGres)
-## API de pagamento
+ frameowrk: VUE.js <br>
+ componentes <br>
+ bibliotecas <br>
+ Banco de Dados: Supabase (postGres)
+ API de pagamento
 
 # 3-analisar critérios técnicos arquitetura de cada artefato reusado
 
