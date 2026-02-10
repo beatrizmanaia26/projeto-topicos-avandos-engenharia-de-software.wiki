@@ -22,7 +22,7 @@ Para todas as funcionalidades utilizar VUE, importes de bilioteca e banco de dad
  frameowrk: VUE.js <br>
  componentes <br>
  bibliotecas <br>
- Banco de Dados: Supabase (postGres)
+ Banco de Dados: Supabase (postGres)<br>
  API de pagamento
 
 # 3-analisar critérios técnicos arquitetura de cada artefato reusado
